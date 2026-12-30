@@ -1,3 +1,29 @@
-build
+# Build directories
+build/
+out/
+
+# STM32 temporary files
 mx.scratch
-!.settings
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Compiled files
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE settings
+.settings/
+.vscode/
+.vs/
+
+# Windows
+Thumbs.db
+Desktop.ini
